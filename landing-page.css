@@ -25,9 +25,10 @@ body {
 }
 
 .logo img {
-  max-height: 40px;
+  max-height: 100px;
   width: auto;
   display: block;
+  filter: brightness(0) invert(1);
 }
 
 .nav-links {
@@ -131,7 +132,7 @@ body {
 .img-container {
   width: 160px;
   height: 160px;
-  border: 4px solid #3882F6;
+  /* border: 4px solid #3882F6; */
   border-radius: 15px;
   overflow: hidden;
   margin-bottom: 8px;
