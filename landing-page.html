@@ -4,13 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Landing Page</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="landing-page.css" />
   </head>
   <body>
     <div class="top-wrapper">
       <header class="header">
         <div class="logo">
-          <img src="assets/logo.png" alt="Proje Logosu" />
+          <img src="lordoftherings.png" alt="Proje Logosu" />
         </div>
         <nav class="nav-links">
           <a href="#">Header Link One</a>
@@ -44,28 +51,36 @@
         <h2 class="info-title">Some random information</h2>
         <div class="cards-container">
           <figure class="card">
-            <img src="assets/info-1.jpg" alt="Açıklama 1" />
+            <div class="img-container">
+              <img src="assets/info-1.jpg" alt="Açıklama 1" />
+            </div>
             <figcaption>
               This is some subtext under an illustration or image
             </figcaption>
           </figure>
 
           <figure class="card">
-            <img src="assets/info-2.jpg" alt="Açıklama 2" />
+            <div class="img-container">
+              <img src="assets/info-2.jpg" alt="Açıklama 2" />
+            </div>
             <figcaption>
               This is some subtext under an illustration or image
             </figcaption>
           </figure>
 
           <figure class="card">
-            <img src="assets/info-3.jpg" alt="Açıklama 3" />
+            <div class="img-container">
+              <img src="assets/info-3.jpg" alt="Açıklama 3" />
+            </div>
             <figcaption>
               This is some subtext under an illustration or image
             </figcaption>
           </figure>
 
           <figure class="card">
-            <img src="assets/info-4.jpg" alt="Açıklama 4" />
+            <div class="img-container">
+              <img src="assets/info-4.jpg" alt="Açıklama 4" />
+            </div>
             <figcaption>
               This is some subtext under an illustration or image
             </figcaption>
@@ -75,29 +90,28 @@
 
       <section class="quote-section">
         <p class="quote-text">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi minima,
-          recusandae ipsum praesentium aperiam eligendi dolorem eos quasi
-          pariatur assumenda, veniam ullam sit, qui numquam suscipit neque ut
-          tempora maiores.
+          This is an inspiring quote, or a testimonial from a customer. Maybe
+          it's just filling up space, or maybe people will actually read it. Who
+          knows? All I know is that it looks nice.
         </p>
         <p class="quote-author">-Thor, God of Thunder</p>
       </section>
 
       <section class="cta-section">
         <div class="cta-box">
-          <div class="cta-text-content">
+          <div class="cta-text">
             <h3>Call to action! It's time!</h3>
             <p>
               Sign up for our product by clicking that button right over there!
             </p>
           </div>
-          <button class="btn border-btn">Sign Up</button>
+          <button class="cta-btn border-btn">Sign up</button>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>Copyright © The Odin Project 2021</p>
+      <p>Copyright © Avşar Zırh - 2026</p>
     </footer>
   </body>
 </html>
